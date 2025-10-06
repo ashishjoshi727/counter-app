@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+
+
+  <script>
+//create promise
+  const promiseOne = new Promise(function(resolve,reject){
+    //do an async task
+    setTimeout(function(){
+      console.log('Async task is complete');
+      resolve()
+    },1000)
+  })  
+
+  promiseOne.then(function(){
+    console.log("promise coonsumed");
+  })
+
+
+  new Promise(function(resolve,reject){
+    setTimeout(function(){
+      console.log("async task 2");
+      resolve()
+    },1000)
+  }).then(function(){
+console.log('async 2 resolved');
+  })
+
+  //promise3
+  new Promise(function(resolve,reject){
+setTimeout(function(){
+resolve({username:'chai',email:'ghjnbghj' })
+},1000)
+  })
+  .then(function(user){
+    console.log(user);
+  })
+
+  //promise 4
+  new Promise(function(resolve,reject){
+    setTimeout(function(){
+let error = false
+if(!error){
+  resolve({username:'asdf',password:'dfbvc'})
+
+} else{
+  reject('error;something went weong ')
+}
+    },1000)
+  })
+  .then((user)=>{
+    console.log(user);
+    return user.username
+  }).then((username)=>{
+    console.log(username);
+  }).catch(function(error){
+    console.log(error);
+  }).finally(()=>console.log('the promise is either resolved'))
+
+//promise5
+new Promise(function(resolve,reject){
+let error = false
+if(!error){
+  resolve({username:'javascrip',password:'1234c'})
+
+} else{
+  reject('error;js went  went weong ')
+}
+    },1000)
+
+
+
+})
+</script>
+</body>
+</html>

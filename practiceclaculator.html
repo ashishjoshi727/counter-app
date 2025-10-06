@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>
+    calculator
+  </title>
+  </head>
+  <body>
+enter no 1 <input type="number" id="num1"><br><br>
+enter no 2 <input type="number" id="num2"><br><br>
+<select id="operator" name="operate">
+  <option value="">select a operator</option>
+  <option value="+">Add</option>
+   <option value="-">subtract</option>
+    <option value="*">multiply</option>
+     <option value="/">divison</option>
+</select>
+<button onclick="submit()">submit</button>
+result:<input type="text" id="result"  readonly>
+
+
+    <script>
+      function submit(){
+let a =parseInt(document.getElementById('num1').value);
+let b= parseInt(document.getElementById('num2').value);
+let op= document.getElementById("operator").value;
+let res;
+if(op=='+'){
+  res= a+b
+}
+else if(op=='-'){
+  res= a-b
+}     
+else if(op=='*'){
+  res= a*b
+
+}
+else if(op=='/'){
+  res= a/b
+
+}
+else{
+  alert("choose operator ");
+}
+document.getElementById('result').value = res;
+}
+    </script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+<title>form validation</title>
+<style>
+  body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     margin: 0;
+        height: 100vh;
+         background-color: #f4f4f4;
+  }
+</style>
+  </head>
+  <body>
+    
+<form name="myform" onsubmit="return validateform()">
+  Name:<input name="name" type="text"><br><br>
+  Email:<input name="email" type="text"><br><br>
+  Password:<input name="password" type="password"><br><br>
+  Age:<input name="age" type="number"><br><br>
+
+  Phone No:<input name="PhoneNumber" type="number"><br><br>
+  Confirm-Password:<input name="ConfirmPassword" type="Password"><br><br>
+  
+  <input type="submit" value="Submit">
+  
+
+</form>
+
+    <script src="form.js"></script>
+
+    
+  </body>
+</html>

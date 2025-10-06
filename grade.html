@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Result </title>
+
+    <style>
+table{
+  height:500px ;
+  width:500px;
+   border:3px solid;
+}
+td, th {
+      padding: 8px;
+      border: 1px solid black;
+    }
+     input[type="text"] {
+      width: 100%;
+      box-sizing: border-box; 
+    }
+
+    button {
+      padding: 6px 16px;
+      font-size: 16px;
+      cursor: pointer;
+      color: black;
+    }
+
+    h1 {
+      text-align: center;
+    }
+    body{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background-color: gray;
+    }
+
+
+    </style>
+  </head>
+  <body>
+    <h1>Check your Result Status</h1>
+    <table >
+      <tr>
+      <th colspan="2">Marks</th>
+      </tr>
+      <tr>
+  <td>Hindi:</td>
+    <td>
+      <input type="text" id="hindi" >
+    </td>
+      </tr>
+      <tr>
+  <td>English:</td>
+    <td> <input type="text" id="english"></td>
+      </tr>
+      <tr>
+  <td>Maths:</td>
+    <td> <input type="text" id="maths"></td>
+      </tr>
+          <tr>
+  <td>Science:</td>
+    <td> <input type="text" id="science"></td>
+      </tr>
+          <tr>
+  <td>German:</td>
+    <td> <input type="text" id="german"></td>
+      </tr>
+
+       <tr style="background-color: rgb(50, 46, 46);">
+      <td colspan="2" style="text-align: center;">
+      <button style="border: none; background-color: rgb(173, 197, 230);font:larger;border-radius:5px;
+      " onclick="submit()">Submit</button>
+      </td>
+      </tr>
+       <tr>
+        <td>Total-Marks:</td>
+      <td >
+        <input type="text" id="total-marks">
+      </td>
+      </tr>
+       <tr>
+        <td>Percentagae:</td>
+      <td >
+        <input type="text" id="percentage">
+      </td>
+      </tr>
+       <tr>
+        <td> Result:</td>
+      <td >
+       <input type="text" id="result-status" readonly>
+      </td>
+      </tr>
+      <tr>
+        <td>  Grade:</td>
+      <td >
+       <input type="text" id="grade" readonly>
+      </td>
+      </tr>
+    </table>
+    
+
+
+
+
+    <script src="grade.js">
+
+    </script>
+  </body>
+</html>

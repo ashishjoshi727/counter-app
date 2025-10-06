@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>guess the random no </title>
+  </head>
+  <body>
+enter user input<input type="number" id="num1">
+<button onclick="check()">check</button>
+<input type="text" id="result" readonly>
+
+    <script>
+      function check(){
+let a= parseInt( document.getElementById('num1').value);
+let b= Math.floor( Math.random()*10)+1;
+let res="";
+if (a==b){
+res="true";
+}
+else{
+  res=false;
+}
+document.getElementById("result").value=res;
+      }
+    </script>
+    
+  </body>
+</html>

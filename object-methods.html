@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //creating an object 
+
+    const task ={
+      title:"complete javascript project",
+      status:'omm ptogress',
+    };
+    // console.log(task)
+
+    //acessing elemsnts and modifying it
+    // console.log(task.title);
+    // task.status='urgent';
+    // console.log(task.status);
+
+    //cloning an object 
+const original=[{name:'alice',age:25},{name:'alice',age:25},{name:'alice',age:25}]
+  const clone ={...original};  //usng the spread operator 
+  console.log(clone); 
+
+  //4.sorting an array of objects 
+  const users=[
+    {name:'charlie',age:35},
+    {name:"alice",age:45},
+    {name:'bob',age:30}
+  ];
+  
+  users.sort((a,b)=>a.age-b.age); //sorting by age
+  console.log(users);
+  
+  </script>
+</body>
+</html>

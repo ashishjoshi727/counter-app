@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>
+    for looop
+  </title>
+</head>
+
+<body>
+  Enter:<input id="number" type="number"><br><br>
+  <select name="option" id="choice">
+    <option value="odd">odd</option>
+    <option value="even">even</option>
+
+  </select>
+
+
+  <button onclick="oddeven()">Submit</button>
+  <p id="output"></p>
+  <script>
+    // let a=1;
+    // while(a<=10){
+    //   document.writeln(a)
+    //   ++a
+    // }
+    function oddeven() {
+
+      let num = parseInt(document.getElementById('number').value);
+      let cho = document.getElementById("choice").value.toLowerCase();
+      let results = "";
+
+      for (let a = 1; a <= num; a++) {
+        if (cho === "even" && a % 2 === 0) {
+          results += a + " ";
+        } 
+        else if (cho === "odd" && a % 2 !== 0) {
+          results += a + " ";
+        }
+      }
+
+      document.getElementById('output').innerHTML = results;
+    }   
+  </script>
+</body>
+
+</html>

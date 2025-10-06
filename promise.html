@@ -1,0 +1,80 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+
+  <script>
+var bhart= true;
+let prom= new Promise(function(resolve,reject){
+if(bhart){
+  resolve('here is sucess')
+
+}
+else{
+  reject('here is failure')
+}
+
+
+
+});
+console.log(prom);
+
+  </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+
+  <script>
+let p1= new Promise((resolve,reject)=>{
+setTimeout(()=>{
+  resolve('this is java script class');
+},2000);
+
+});
+let p2=new Promise((resolve,reject)=>{
+  setTimeout(()=>{
+    resolve("this is react js class");
+  },3000);
+})
+let p3=new Promise((resolve,reject)=>{
+setTimeout(()=>{
+  resolve('this is node js class')
+},1000);
+
+});
+// console.log(p1);
+// console.log(p2);
+// console.log(p3);
+
+p1.then((value)=>{
+  console.log(value);
+
+})
+p2.then((value)=>{
+  console.log(value);
+})
+p3.then((value)=>{
+  console.log(value);
+})
+let promise_all=Promise.all([p1,p2,p3])
+promise_all.then((value)=>{
+  console.log(value);
+})
+  </script>
+</body>
+</html>

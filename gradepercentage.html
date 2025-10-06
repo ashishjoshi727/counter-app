@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+  </head>
+  <body>
+subject1:<input type="number" id="sub1"><br><br>
+subject2:<input type="number" id="sub2"><br><br>
+subject3:<input type="number" id="sub3"><br><br>
+subject4:<input type="number" id="sub4"><br><br>
+subject5:<input type="number" id="sub5"><br><br>
+<button onclick="sub()">Submit</button><br><br>
+percentage:<input type="text" id="percentage" readonly><br><br>
+grade:<input type="text" id="grade" readonly><br><br>
+    <script>
+function sub(){
+ let a=parseInt(document.getElementById('sub1').value);
+  let b=parseInt(document.getElementById('sub2').value);
+ let c=parseInt(document.getElementById('sub3').value);
+ let d=parseInt(document.getElementById('sub4').value);
+ let e=parseInt(document.getElementById('sub5').value);
+
+per=((a+b+c+d+e)/500)*100
+ document.getElementById('percentage').value = per
+  if(per>=90){
+grade="A";
+  }
+else if(per>=80){
+grade="b"
+}
+else if(per>=70){
+  grade="c"
+
+}
+else if(per>=60){
+  grade="c"
+}
+else if(per>=50){
+grade="d"
+}
+else{
+  grade="f"
+}
+  
+  document.getElementById("grade").value=grade;
+}
+    
+    </script>
+  </body>
+</html>

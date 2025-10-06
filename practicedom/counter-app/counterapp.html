@@ -1,0 +1,52 @@
+<!-- Build a counter app:
+
+Two buttons: + and –
+
+A <span> shows the count.
+
+Clicking + increases, clicking – decreases. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter App</title>
+  <style>
+    body {
+  background-color: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  background-color: #2c2c2c;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(71, 243, 255, 0.4);
+}
+
+  </style>
+</head>
+<body>
+ <div class="box">
+<h1 id="value">0</h1>
+  <button onclick="inc()">+</button>
+  <button onclick="dec()">-</button>
+  </div>
+  <script src="counter.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>ATM Machine Pin</title>
+  </head>
+  <body>
+    Enter Pin: <input type="number" id="pin">
+    <p id="demo"></p>
+    <button onclick="check()">Check</button>
+
+    <div id="actions" style="display: none;">
+      <button onclick="showBalance()">Check Balance</button>
+      <button onclick="withdraw()">Withdraw Amount</button>
+      <button onclick="deposit()">Deposit Amount</button>
+    </div>
+
+    <script>
+      const accounts = [
+        { pin: 1234, balance: 20000 },
+        { pin: 5678, balance: 34000 },
+        { pin: 3456, balance: 26000 }
+      ];
+
+      // store current logged-in account globally
+      let currentAccount = null;
+
+      function check() {
+        let enteredPin = parseInt(document.getElementById("pin").value);
+        currentAccount = null;
+
+        for (let i = 0; i < accounts.length; i++) {
+          if (accounts[i].pin === enteredPin) {
+            currentAccount = accounts[i];
+            break;
+          }
+        }
+
+        if (currentAccount) {
+          document.getElementById("demo").innerText =
+            "✅ Access Granted!";
+          document.getElementById("actions").style.display = "block";
+        } else {
+          document.getElementById("demo").innerText =
+            "❌ Access Denied: Incorrect PIN";
+          document.getElementById("actions").style.display = "none";
+        }
+      }
+
+      function showBalance() {
+        if (currentAccount) {
+          alert("Your Balance is: ₹" + currentAccount.balance);
+        }
+      }
+
+      function withdraw() {
+        if (!currentAccount) return;
+        let amount = parseInt(prompt("Enter amount to withdraw:"));
+        if (amount > 0 && amount <= currentAccount.balance) {
+          currentAccount.balance -= amount;
+          alert("Withdrawal successful! New Balance: ₹" + currentAccount.balance);
+        } else {
+          alert("❌ Invalid amount or insufficient balance");
+        }
+      }
+
+      function deposit() {
+        if (!currentAccount) return;
+        let amount = parseInt(prompt("Enter amount to deposit:"));
+        if (amount > 0) {
+          currentAccount.balance += amount;
+          alert("✅ Deposit successful! New Balance: ₹" + currentAccount.balance);
+        } else {
+          alert("❌ Invalid amount!");
+        }
+      }
+    </script>
+  </body>
+</html>
